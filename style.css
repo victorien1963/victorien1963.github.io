@@ -173,27 +173,8 @@ header:after,
   background: var(--accent);
   height: 2px;
 }
-.logo {
-  display: inline-block;
-  font:
-    italic 850 37px/1 Tight,
-    sans-serif;
-  letter-spacing: -0.066em;
-  padding: 0 6px 3px 0;
-  transition: transform 0.4s var(--curve);
-}
-.logo i {
-  color: var(--accent);
-  margin-left: 0.005em;
-  font-style: normal;
-}
-.logo:hover {
-  transform: rotate(-8deg) scale(1.08);
-}
 nav {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  padding-left: 14px;
   display: flex;
   gap: clamp(28px, 3.3vw, 66px);
   font-size: 14px;
@@ -1476,7 +1457,7 @@ footer .big {
   nav {
     gap: 23px;
     font-size: 13px;
-    left: 48%;
+    padding-left: 10px;
   }
   nav a:before {
     left: -10px;
@@ -1546,9 +1527,6 @@ footer .big {
     --gutter: 6.2vw;
     --head: 72px;
   }
-  .logo {
-    font-size: 34px;
-  }
   .menu {
     display: flex;
     align-items: center;
@@ -1577,6 +1555,11 @@ footer .big {
   }
   .top-actions {
     gap: 14px;
+    flex: 1;
+  }
+  .theme {
+    margin-left: -9px;
+    margin-right: auto;
   }
   nav {
     display: none;
@@ -1584,7 +1567,6 @@ footer .big {
     left: calc(-1 * var(--gutter));
     width: 100vw;
     top: var(--head);
-    transform: none;
     background: var(--bg);
     box-shadow: 0 32px 36px -19px #081b1d30;
     padding: 8px var(--gutter) 26px;
@@ -1750,9 +1732,6 @@ footer .big {
   .reach svg {
     width: 14px;
     height: 14px;
-  }
-  .logo {
-    font-size: 30px;
   }
   .theme {
     width: 36px;
