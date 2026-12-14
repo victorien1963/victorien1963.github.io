@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-Hant" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#081517" />
+    <meta
+      name="description"
+      content="Vic Yen 嚴庭亞｜前端工程師。金融 App、Web 平台、互動資料視覺化與個人開發作品。"
+    />
+    <title>Vic Yen 嚴庭亞 — Frontend Engineer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23081517' rx='8'/%3E%3Cpath d='M6 6L15 26L24 6' stroke='%2383f4e2' stroke-width='2.2' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      style="position: absolute; width: 0; height: 0; overflow: hidden"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5" /></symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8" /></symbol>
+        <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8" /></symbol>
+        <symbol id="download" viewBox="0 0 24 24">
+          <path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5" />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.6" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4.6" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4.22 4.22l2.12 2.12m11.32 11.32 2.12 2.12M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"
+          />
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M20.8 14.3A9.3 9.3 0 0 1 9.7 3.2a9 9 0 1 0 11.1 11.1Z" />
+        </symbol>
+        <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" /></symbol>
+        <symbol id="copy" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="13" height="13" rx="2" />
+          <path d="M15 5V3H3v12h2" />
+        </symbol>
+        <symbol id="drag-icon" viewBox="0 0 24 24">
+          <path d="M2 12h20m-4-4 4 4-4 4M6 8l-4 4 4 4M12 2v20M8 6l4-4 4 4M8 18l4 4 4-4" />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#projects">跳到精選作品</a>
+    <header id="header">
+      <div class="wrap top">
+        <a class="logo" href="#intro" aria-label="Vic Yen 首頁">
+          <span aria-hidden="true">VY<i>.</i></span>
+        </a>
+        <nav aria-label="主要導覽" id="navigation">
+          <a href="#intro" class="active">個人簡介</a><a href="#projects">精選作品</a
+          ><a href="#experience">工作經歷</a><a href="#skills">專業技能</a>
+        </nav>
+        <div class="top-actions">
+          <button type="button" class="iconbtn theme" aria-label="切換淺色模式" title="切換淺色模式">
+            <svg><use href="#sun" /></svg></button
+          ><a class="reach" href="#contact"
+            >聯絡方式 <svg><use href="#up-right" /></svg
+          ></a>
+          <button
+            type="button"
+            class="iconbtn menu"
+            aria-label="導覽選單"
+            aria-controls="navigation"
+            aria-expanded="false"
+          >
+            <i></i><i></i>
+          </button>
+        </div>
+      </div>
+      <div class="progress"></div>
+    </header>
+    <main>
+      <section id="intro" aria-labelledby="name">
+        <div class="hero-frame">
+          <canvas id="art" aria-hidden="true"></canvas>
+          <div class="wrap intro-wrap">
+            <div class="bio">
+              <div class="profile">
+                <img src="assets/portrait.webp" width="72" height="72" alt="嚴庭亞個人照" />
+                <div>
+                  <strong>嚴庭亞</strong>
+                  <div class="location">
+                    <svg><use href="#pin" /></svg>Taipei, Taiwan
+                  </div>
+                </div>
+              </div>
+              <h1 id="name" lang="en">Vic Yen<span>.</span></h1>
+              <h2 lang="en">Frontend Engineer</h2>
+              <p>以 React 與 React&nbsp;Native 開發金融產品，<br />用互動圖表讓複雜的資料一目了然。</p>
+              <div class="actions">
+                <a href="#projects" class="pill primary"
+                  >探索作品 <svg><use href="#down" /></svg></a
+                ><a
+                  href="Vic-Yen.pdf"
+                  download="Vic-Yen.pdf"
+                  class="pill download"
+                  aria-label="下載履歷 PDF"
+                  >下載履歷 <svg><use href="#download" /></svg
+                ></a>
+              </div>
+            </div>
+            <button
+              type="button"
+              id="gesture"
+              aria-label="捲動頁面或點擊切換構圖，拖曳或按方向鍵移動圖形"
+              aria-describedby="drag-label"
+            ></button>
+            <div class="hero-foot">
+              <a href="#projects" class="scroll-note micro"><i></i>SCROLL TO EXPLORE</a>
+              <div class="art-meta">
+                <span id="drag-label" class="hint"
+                  ><svg><use href="#drag-icon" /></svg> 捲動或拖曳</span
+                >
+                <span class="art-index micro" aria-live="polite" aria-label="圓弧拼圖，第 1 款，共 3 款"
+                  ><b>01</b><span>/</span>03</span
+                >
+                <div class="art-steps">
+                  <button class="round prev" type="button" aria-label="上一個幾何構圖">
+                    <svg><use href="#arrow" /></svg></button
+                  ><button class="round play" type="button" aria-label="暫停動畫">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3" /></svg></button
+                  ><button class="round next" type="button" aria-label="下一個幾何構圖">
+                    <svg><use href="#arrow" /></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section alt">
+        <div class="wrap">
+          <div class="kicker"><span>01</span>精選作品</div>
+          <div class="work-head">
+            <h2 class="big">Selected Work<span>.</span></h2>
+            <div role="group" class="filters" aria-label="篩選作品">
+              <button data-group="pick" aria-pressed="true">精選</button
+              ><button data-group="app" aria-pressed="false">App</button
+              ><button data-group="web" aria-pressed="false">Web</button
+              ><button data-group="viz" aria-pressed="false">資料視覺化</button
+              ><button data-group="all" aria-pressed="false">全部</button>
+            </div>
+          </div>
+          <div class="works"></div>
+          <button type="button" class="more pill">
+            看全部作品 <svg><use href="#plus" /></svg>
+          </button>
+          <p class="sr" id="resultCount" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="section" id="experience">
+        <div class="wrap career">
+          <div class="sticky">
+            <div class="kicker"><span>02</span>工作經歷</div>
+            <h2 class="big">Experience<span>.</span></h2>
+            <p class="lede">從品牌視覺與網頁設計出發，<br />一路做到資料平台和行動金融服務。</p>
+            <svg id="career-art" viewBox="0 0 420 260" fill="none" aria-hidden="true"></svg>
+          </div>
+          <div class="jobs"></div>
+        </div>
+      </section>
+      <section class="section alt" id="skills">
+        <div class="wrap">
+          <div class="kicker"><span>03</span>專業技能</div>
+          <h2 class="big">Expertise<span>.</span></h2>
+          <div class="skill-rows"></div>
+          <div class="edu">
+            <div>
+              <h3>學歷 <small>Education</small></h3>
+              <div class="school">
+                <time>2026.09 — 就讀中</time>
+                <h4>輔仁大學</h4>
+                <p>資訊工程學系碩士在職專班</p>
+              </div>
+              <div class="school">
+                <time>2014.09 — 2018.07</time>
+                <h4>國立臺南藝術大學</h4>
+                <p>應用音樂學系・藝術管理組</p>
+              </div>
+            </div>
+            <div>
+              <h3>語言 <small>Languages</small></h3>
+              <div class="language">
+                <b>英文</b>
+                <p>TOEIC 800 · 聽讀寫精通，口說中等</p>
+              </div>
+              <div class="language">
+                <b>日文</b>
+                <p>聽讀中等，口說與書寫略懂</p>
+              </div>
+              <div class="language">
+                <b>台語</b>
+                <p>中等</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <canvas id="motif" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="kicker"><span>04</span>聯絡方式</div>
+        <h2 class="big">Let’s talk<span>.</span></h2>
+        <p class="lede">歡迎來信聊聊資深前端工程師的職缺。<br />台北全職或遠端，錄取後一個月可到職。</p>
+        <div class="email">
+          <a href="mailto:victorien1963@gmail.com"
+            >victorien1963@gmail.com <svg><use href="#up-right" /></svg></a
+          ><button
+            type="button"
+            class="round"
+            aria-label="複製電子信箱"
+            title="複製電子信箱"
+            id="copyMail"
+          >
+            <svg><use href="#copy" /></svg></button
+          ><span role="status" id="copied"></span>
+        </div>
+        <div class="social">
+          <a href="https://github.com/victorien1963" target="_blank" rel="noopener noreferrer"
+            >GitHub · victorien1963 <svg><use href="#up-right" /></svg></a
+          ><a href="https://github.com/VictorienYen" target="_blank" rel="noopener noreferrer"
+            >GitHub · VictorienYen <svg><use href="#up-right" /></svg
+          ></a>
+        </div>
+        <div class="end">
+          <span class="micro">© 2026 VIC YEN</span
+          ><a href="#intro"
+            >回到頂端 <svg><use href="#down" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="case" aria-labelledby="case-title">
+      <div class="case-shell">
+        <div class="case-top">
+          <span class="micro case-count"></span>
+          <button class="round close" type="button" autofocus aria-label="關閉專案">
+            <svg><use href="#plus" /></svg>
+          </button>
+        </div>
+        <div class="inside"></div>
+      </div>
+    </dialog>
+    <dialog id="zoom" aria-label="作品大圖">
+      <button type="button" class="round close" aria-label="關閉大圖">
+        <svg><use href="#plus" /></svg>
+      </button>
+      <div></div>
+    </dialog>
+    <script src="data.js"></script>
+
+    <script src="lib/d3.min.js"></script>
+    <script src="geometry.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>
